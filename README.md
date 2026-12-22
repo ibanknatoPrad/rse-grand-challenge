@@ -1,5 +1,13 @@
 # grand-challenge.org
 
+
+
+[<img width="1800" height="277" alt="image" src="https://github.com/user-attachments/assets/10ffe5fb-1488-4e0e-b690-5c4b7cc94ff7" />
+](https://topbrain2026.grand-challenge.org/)
+
+[<img width="80" height="126" alt="image" src="https://github.com/user-attachments/assets/4eb73bd9-f665-46dc-b496-949a017744e9" />
+](https://cowbenchmark.github.io/)
+
 [![Build Status](https://github.com/DIAGNijmegen/rse-grand-challenge/workflows/CI/badge.svg)](https://github.com/DIAGNijmegen/rse-grand-challenge/actions?query=workflow%3ACI+branch%3Amain)
 [![Documentation](https://img.shields.io/badge/docs-published-success)](https://diagnijmegen.github.io/rse-grand-challenge/)
 [![Black Code Style](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/ambv/black)
